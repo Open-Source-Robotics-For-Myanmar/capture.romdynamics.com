@@ -2,8 +2,8 @@
 // This classic script works on file:// previews and Cloudflare without a server or build step.
 window.SITE_DATA = {
   "meta": {
-    "title": "ROM Dynamics — Autonomous Mobile Robots",
-    "description": "Autonomous mobile robots and intelligent systems by ROM Dynamics. Robotics engineering for logistics, healthcare, hospitality, and industry in Myanmar.",
+    "title": "ROM Dynamics — AI Drone Systems",
+    "description": "AI-powered autonomous aerial systems, intelligent drone interception, aerial robotics, and immersive drone simulation technologies by ROM Dynamics.",
     "accent": "#b92722"
   },
   "brand": {
@@ -44,71 +44,72 @@ window.SITE_DATA = {
     }
   ],
   "hero": {
-    "category": "AUTONOMOUS MOBILE ROBOTICS",
+    "category": "AI-DRIVEN AERIAL SYSTEMS",
     "credit": "ROM DYNAMICS · YANGON, MYANMAR",
-    "eyebrow": "INTELLIGENCE IN MOTION",
+    "eyebrow": "INTELLIGENCE IN THE AIR",
     "wordmark": "ROM",
     "submark": "DYNAMICS",
-    "tagline": "Movement. Made intelligent.",
-    "subtitle": "Autonomous Mobile Robots",
-    "image": "assets/amr-concept.svg",
-    "cta": "Explore our robots",
+    "tagline": "A new perspective on autonomy.",
+    "subtitle": "AI Drone Systems",
+    "image": "assets/drone-concept.webp",
+    "cta": "Explore our systems",
     "ctaHref": "#products",
-    "footerLine1": "BUILT TO MOVE.",
-    "footerLine2": "ENGINEERED WITH PURPOSE."
+    "footerLine1": "ENGINEERED TO FLY.",
+    "footerLine2": "DESIGNED TO THINK."
   },
   "vision": {
     "label": "OUR VISION",
-    "heading": "Let robots move.",
-    "headingMuted": "Let people create more.",
+    "heading": "Beyond flight.",
+    "headingMuted": "Into intelligent autonomy.",
     "paragraphs": [
-      "Movement is at the heart of every operation. ROM Dynamics develops autonomous mobile robots and intelligent systems for the everyday journeys that keep businesses moving.",
-      "From a warehouse floor to a hospital corridor, we bring hardware, software, and engineering together to put robotics to work."
+      "The future of aerial technology goes beyond simply taking flight. ROM Dynamics explores the possibilities of intelligent aerial systems through artificial intelligence, autonomous control, and advanced robotics.",
+      "From autonomous counter-drone technologies to immersive flight simulation, we bring software, hardware, and intelligent engineering together to expand what aerial systems can accomplish."
     ],
     "features": [
       {
-        "title": "Sense the surroundings.",
-        "description": "Understand the environment with sensing and autonomous navigation."
+        "title": "See beyond the ordinary.",
+        "description": "Explore AI-powered visual perception and intelligent aerial awareness."
       },
       {
-        "title": "Find a better way.",
-        "description": "Bring intelligent control to the movement of materials and everyday deliveries."
+        "title": "Make autonomy possible.",
+        "description": "Integrate intelligent control and autonomous capabilities into aerial robotic systems."
       },
       {
-        "title": "Build for your operation.",
-        "description": "Connect robotics engineering to meet your business requirements, spaces, and workflows."
+        "title": "Simulate. Learn. Innovate.",
+        "description": "Develop aerial technology through virtual environments, flight simulation, and engineering experimentation."
       }
     ]
   },
 
+  // product data 
   "products": {
-    "label": "OUR ROBOTS",
-    "eyebrow": "AUTONOMY. WITH PURPOSE.",
-    "heading": "Meet your next",
-    "headingMuted": "move.",
-    "description": "Discover intelligent robotic solutions designed for industrial automation, healthcare, hospitality, education, and precision-driven operations.",
+    "label": "OUR SYSTEMS",
+    "eyebrow": "INTELLIGENCE. IN THE AIR.",
+    "heading": "Explore our",
+    "headingMuted": "systems.",
+    "description": "Discover intelligent aerial technologies combining artificial intelligence, autonomous flight, counter-drone capabilities, and immersive simulation environments.",
 
     "items": [
       {
-        "label": "INDUSTRIAL / LIFT AMR",
-        "category": "HEAVY-DUTY AUTONOMOUS MOBILE ROBOT",
-        "name": "Moving heavy loads. Automating operations.",
-        "description": "Designed for factories and warehouses, our Industrial Lift AMR automates the lifting and transportation of heavy materials. With payload capabilities ranging from a 300 kg prototype to the 1.5-ton class, it brings autonomous material handling to demanding industrial environments.",
-        "image": "assets/300-kg-payload-amr.webp",
-        "imageAlt": "Reference image of a 300 kg industrial lifting autonomous mobile robot",
-        "imageCaption": "300 KG REFERENCE MODEL",
+        "label": "COUNTER-UAS / INTERCEPT",
+        "category": "AUTONOMOUS DRONE INTERCEPTION SYSTEM",
+        "name": "Intelligent interception. Autonomous response.",
+        "description": "An AI-powered autonomous counter-drone system designed to detect, track, and intercept unauthorized aerial drones. Integrating computer vision and autonomous aerial control, the system explores intelligent approaches to aerial threat response and airspace protection.",
+        "image": "assets/intercept-drone.avif",
+        "imageAlt": "Autonomous aerial counter-drone system",
+        "imageCaption": "AI-POWERED DRONE INTERCEPTION",
         "details": [
           {
-            "label": "Payload capacity",
-            "value": "300 kg – 1.5 ton"
-          },
-          {
             "label": "Core capability",
-            "value": "Autonomous lifting & transport"
+            "value": "Autonomous drone interception"
           },
           {
-            "label": "Applications",
-            "value": "Factories & warehouses"
+            "label": "AI technology",
+            "value": "Computer vision & object tracking"
+          },
+          {
+            "label": "Application",
+            "value": "Counter-UAS & airspace protection"
           }
         ],
         "cta": "Discuss your application",
@@ -116,25 +117,25 @@ window.SITE_DATA = {
       },
 
       {
-        "label": "HOSPITAL / AMR",
-        "category": "HEALTHCARE AUTONOMOUS MOBILE ROBOT",
-        "name": "Smarter delivery. Better workflows.",
-        "description": "An autonomous mobile robot designed to streamline internal transportation in hospitals. It supports the delivery of medications, laboratory samples, and medical supplies across healthcare facilities.",
-        "image": "assets/nurse.jpeg",
-        "imageAlt": "Hospital autonomous mobile robot designed for medical supply transportation",
-        "imageCaption": "HOSPITAL AUTOMATION",
+        "label": "COUNTER-UAS / CAPTURE",
+        "category": "AUTONOMOUS DRONE CAPTURE SYSTEM",
+        "name": "Capture without destruction.",
+        "description": "An autonomous aerial capture system designed to approach and secure target drones using a capture mechanism rather than destructive interception. Combining intelligent target recognition and autonomous flight technologies, it explores alternative approaches to counter-drone operations.",
+        "image": "assets/capture-drone.avif",
+        "imageAlt": "Autonomous drone capture system",
+        "imageCaption": "NON-DESTRUCTIVE DRONE CAPTURE",
         "details": [
           {
             "label": "Core capability",
-            "value": "Autonomous indoor delivery"
+            "value": "Autonomous aerial capture"
           },
           {
-            "label": "Transport",
-            "value": "Medication & medical supplies"
+            "label": "Capture approach",
+            "value": "Net-based capture mechanism"
           },
           {
-            "label": "Applications",
-            "value": "Hospitals & healthcare facilities"
+            "label": "Application",
+            "value": "Counter-UAS & drone recovery"
           }
         ],
         "cta": "Discuss your application",
@@ -142,137 +143,90 @@ window.SITE_DATA = {
       },
 
       {
-        "label": "RESTAURANT / AMR",
-        "category": "AUTONOMOUS SERVICE ROBOT",
-        "name": "Delivering service through autonomy.",
-        "description": "Designed for restaurant environments, our Restaurant AMR autonomously transports food and meals while navigating indoor spaces and avoiding obstacles to support everyday food service operations.",
-        "image": "assets/waiter.jpeg",
-        "imageAlt": "Autonomous restaurant delivery robot transporting meals",
-        "imageCaption": "AUTONOMOUS FOOD DELIVERY",
+        "label": "SIMULATION / SOFTWARE",
+        "category": "VR & FPV DRONE SIMULATION SOFTWARE",
+        "name": "Experience flight. Without limits.",
+        "description": "An immersive virtual simulation environment for drone flight training, FPV experience, and aerial robotics experimentation. Explore flight scenarios, develop piloting skills, and test concepts in a controlled digital environment.",
+        "image": "assets/drone-simulation.avif",
+        "imageAlt": "Virtual reality FPV drone flight simulation environment",
+        "imageCaption": "IMMERSIVE FLIGHT SIMULATION",
         "details": [
           {
             "label": "Core capability",
-            "value": "Autonomous food delivery"
+            "value": "Virtual drone flight simulation"
           },
           {
-            "label": "Navigation",
-            "value": "Indoor obstacle avoidance"
-          },
-          {
-            "label": "Applications",
-            "value": "Restaurants & food service"
-          }
-        ],
-        "cta": "Discuss your application",
-        "ctaHref": "#contact"
-      },
-
-      {
-        "label": "GENERAL / EDU AMR",
-        "category": "VERSATILE AUTONOMOUS MOBILE ROBOT PLATFORM",
-        "name": "One platform. Multiple possibilities.",
-        "description": "A versatile autonomous mobile robot platform designed for material transportation, practical experimentation, and robotics research. Suitable for industrial facilities, warehouses, offices, and educational environments.",
-        "image": "assets/edu.jpeg",
-        "imageAlt": "General purpose autonomous mobile robot platform",
-        "imageCaption": "GENERAL-PURPOSE ROBOTICS PLATFORM",
-        "details": [
-          {
-            "label": "Core capability",
-            "value": "Autonomous mobility"
+            "label": "Technology",
+            "value": "VR & FPV simulation"
           },
           {
             "label": "Applications",
-            "value": "Transport & experimentation"
-          },
-          {
-            "label": "Environments",
-            "value": "Industry, offices & education"
+            "value": "Training, education & research"
           }
         ],
-        "cta": "Discuss your application",
-        "ctaHref": "#contact"
-      },
-
-      {
-        "label": "ROBOTIC ARM / MULTIFUNCTIONAL",
-        "category": "VISION-GUIDED ROBOTIC ARM",
-        "name": "Precision meets intelligent automation.",
-        "description": "An intelligent robotic arm integrating camera-based object detection to identify object locations and perform automated pick-and-place operations. Designed for manufacturing workflows, including assembly, sorting, packaging, and laboratory applications.",
-        "image": "assets/edu.jpeg",
-        "imageAlt": "Camera-equipped robotic arm performing vision-guided pick and place automation",
-        "imageCaption": "VISION-GUIDED ROBOTIC AUTOMATION",
-        "details": [
-          {
-            "label": "Core capability",
-            "value": "Automated pick & place"
-          },
-          {
-            "label": "Vision system",
-            "value": "Camera & object detection"
-          },
-          {
-            "label": "Applications",
-            "value": "Assembly, sorting & packaging"
-          }
-        ],
-        "cta": "Discuss your application",
+        "cta": "Explore simulation solutions",
         "ctaHref": "#contact"
       }
     ],
 
     "applications": [
       {
-        "label": "01 / INDUSTRY",
-        "title": "Factories & warehouses",
-        "description": "Automate heavy-load transportation and material handling with autonomous mobile robots designed for industrial operations."
+        "label": "01 / AIRSPACE SECURITY",
+        "title": "Counter-drone systems",
+        "description": "Explore intelligent aerial systems designed for detecting, tracking, and responding to unauthorized drone activity."
       },
       {
-        "label": "02 / HEALTHCARE",
-        "title": "Hospitals & medical facilities",
-        "description": "Support internal hospital logistics through autonomous transportation of medications, laboratory samples, and medical supplies."
+        "label": "02 / AERIAL ROBOTICS",
+        "title": "Autonomous aerial systems",
+        "description": "Bring artificial intelligence, computer vision, and autonomous control together in advanced aerial robotics."
       },
       {
-        "label": "03 / HOSPITALITY",
-        "title": "Restaurants & food service",
-        "description": "Improve food delivery workflows with autonomous robots that navigate indoor environments and avoid obstacles."
+        "label": "03 / DRONE RECOVERY",
+        "title": "Non-destructive capture",
+        "description": "Explore alternative drone interception approaches through autonomous capture and recovery technologies."
       },
       {
-        "label": "04 / EDUCATION & RESEARCH",
-        "title": "Learning & experimentation",
-        "description": "Explore autonomous mobility through flexible robotic platforms for educational, experimental, and research applications."
+        "label": "04 / EDUCATION",
+        "title": "Flight training & simulation",
+        "description": "Create immersive learning experiences through virtual reality and FPV drone simulation."
       },
       {
-        "label": "05 / MANUFACTURING",
-        "title": "Precision & production",
-        "description": "Bring vision-guided robotic automation into assembly, sorting, packaging, and pick-and-place operations."
-      }
-    ]
-  },
-  "technology": {
-    "label": "THE TECHNOLOGY",
-    "heading": "Complex thinking.",
-    "headingMuted": "Simple movement.",
-    "description": "Autonomous robotics brings sensing, navigation, and control together. Our work connects mechanical design, electronics, embedded systems, and software.",
-    "visual": "map",
-    "image": "",
-    "imageAlt": "",
-    "caption": "SENSE → PLAN → MOVE",
-    "items": [
-      {
-        "title": "Perception & navigation",
-        "description": "Understand the space around the robot and plan purposeful movement."
-      },
-      {
-        "title": "Hardware & embedded systems",
-        "description": "Connect sensors, electronics, and robot hardware with embedded software."
-      },
-      {
-        "title": "Software & integration",
-        "description": "Bring control, monitoring, and application software into the robot workflow."
+        "label": "05 / RESEARCH & DEVELOPMENT",
+        "title": "Aerial technology innovation",
+        "description": "Experiment with intelligent flight systems, computer vision, simulation, and autonomous aerial technologies."
       }
     ]
   },
 
+  // ============ Technology section ==============
+
+  
+  "technology": {
+    "label": "THE TECHNOLOGY",
+    "heading": "Intelligence takes",
+    "headingMuted": "flight.",
+    "description": "Aerial autonomy brings artificial intelligence, computer vision, flight control, and embedded engineering together. We explore the technologies that make intelligent aerial systems possible.",
+    "visual": "map",
+    "image": "",
+    "imageAlt": "",
+    "caption": "PERCEIVE → COMPUTE → CONTROL",
+    "items": [
+      {
+        "title": "AI & computer vision",
+        "description": "Explore visual perception, object recognition, and intelligent aerial awareness through AI-driven systems."
+      },
+      {
+        "title": "Flight control & embedded systems",
+        "description": "Integrate electronic hardware, embedded computing, and autonomous flight control technologies."
+      },
+      {
+        "title": "Simulation & software engineering",
+        "description": "Connect virtual environments, software systems, and simulation technologies for aerial robotics development."
+      }
+    ]
+  },
+
+  // ==================== team member ==================================
   "team": {
     "label": "THE PEOPLE",
     "heading": "The people",
@@ -368,13 +322,15 @@ window.SITE_DATA = {
     }
   },
 
+  // ====================== About session ================
+
   "about": {
     "label": "OUR STORY",
     "heading": "Built with curiosity.",
     "headingMuted": "Driven by purpose.",
     "paragraphs": [
-      "ROM Dynamics Company Limited is a robotics and AI technology company based in Yangon, Myanmar. We develop autonomous mobile robots, intelligent systems, and industrial robot accessories.",
-      "Alongside product engineering, we provide technical training, consultation, and engineering education to support robotics and AI development in Myanmar and the ASEAN region."
+      "ROM Dynamics Company Limited is a robotics and artificial intelligence technology company based in Yangon, Myanmar. We develop autonomous mobile robots, intelligent aerial systems, and advanced robotic technologies.",
+      "Our work spans robotics engineering, AI-driven aerial systems, simulation technologies, technical training, and engineering education."
     ],
     "cta": "Discover ROM Dynamics",
     "ctaHref": "https://romdynamics.com/",
@@ -396,7 +352,7 @@ window.SITE_DATA = {
   },
   "footer": {
     "copyright": "ROM DYNAMICS CO. LTD.",
-    "tagline": "AUTONOMOUS MOBILE ROBOTICS",
+    "tagline": "AI-DRIVEN AERIAL SYSTEMS",
     "socials": [
       {
         "label": "LinkedIn",
