@@ -95,7 +95,7 @@ window.SITE_DATA = {
         "category": "AUTONOMOUS DRONE INTERCEPTION SYSTEM",
         "name": "Intelligent interception. Autonomous response.",
         "description": "An AI-powered autonomous counter-drone system designed to detect, track, and intercept unauthorized aerial drones. Integrating computer vision and autonomous aerial control, the system explores intelligent approaches to aerial threat response and airspace protection.",
-        "image": "assets/intercept-drone.avif",
+        "image": "assets/intercept-drone.webp",
         "imageAlt": "Autonomous aerial counter-drone system",
         "imageCaption": "AI-POWERED DRONE INTERCEPTION",
         "details": [
@@ -121,7 +121,7 @@ window.SITE_DATA = {
         "category": "AUTONOMOUS DRONE CAPTURE SYSTEM",
         "name": "Capture without destruction.",
         "description": "An autonomous aerial capture system designed to approach and secure target drones using a capture mechanism rather than destructive interception. Combining intelligent target recognition and autonomous flight technologies, it explores alternative approaches to counter-drone operations.",
-        "image": "assets/capture-drone.avif",
+        "image": "assets/capture-drone.webp",
         "imageAlt": "Autonomous drone capture system",
         "imageCaption": "NON-DESTRUCTIVE DRONE CAPTURE",
         "details": [
@@ -147,7 +147,7 @@ window.SITE_DATA = {
         "category": "VR & FPV DRONE SIMULATION SOFTWARE",
         "name": "Experience flight. Without limits.",
         "description": "An immersive virtual simulation environment for drone flight training, FPV experience, and aerial robotics experimentation. Explore flight scenarios, develop piloting skills, and test concepts in a controlled digital environment.",
-        "image": "assets/drone-simulation.avif",
+        "image": "assets/drone-simulation.webp",
         "imageAlt": "Virtual reality FPV drone flight simulation environment",
         "imageCaption": "IMMERSIVE FLIGHT SIMULATION",
         "details": [
